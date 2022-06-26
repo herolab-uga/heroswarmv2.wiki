@@ -1,0 +1,1 @@
+Assembling the frame, electronics and motors
