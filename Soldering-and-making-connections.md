@@ -13,4 +13,7 @@ The motor driver and the Feather Sense need pins soldered to them. Place the hea
 
 ### 2. Soldering the Powerboost and breakout board
 
-### 3. Wiring Board together 
+Solder the breakout board to the Powerboost:
+<p align="center">
+<img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/powerboost_breakout.jpg" width="300" height = "300">
+</p>
