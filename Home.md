@@ -30,7 +30,7 @@ Steps for assembling the robot
 1. [Frame 3D Printing](http://github.com/herolab-uga/heroswarmv2/wiki/Frame-3D-Printing)
 2. [Soldering and making connections.](http://github.com/herolab-uga/heroswarmv2/wiki/Soldering-and-Making-Connections)
 3. [Assembling the frame, electronics and motors.](http://github.com/herolab-uga/heroswarmv2/wiki/Assembling-the-frame,-electronics,-and-motors)
-4. [Installing software and configuring raspberry pi.](http://github.com/herolab-uga/heroswarmv2/wiki/Installing-software-and-configuring-raspberry-pi)
+4. [Installing Software and Configuring Raspberry Pi.](http://github.com/herolab-uga/heroswarmv2/wiki/Installing-software-and-configuring-raspberry-pi)
 5. [Testing basic control programs](http://github.com/herolab-uga/heroswarmv2/wiki/Testing-basic-control-programs)
 
 ## Required parts
