@@ -1,1 +1,0 @@
-Installing software and configuring raspberry pi
