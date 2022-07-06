@@ -1,1 +1,62 @@
-Assembling the frame, electronics and motors
+## Feather Sense and Motor Driver Sub-assembly
+Using some hot glue, glue the motor driver to the back of the Feather Sense frame, and ensure that the orientation matches the picture below. Place the Feather Sense into the frame with the pins facing backward. Connect the pins of the motor driver to the Feather Sense board using the image below: 
+
+<p align="center">
+<img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/back_no_i2c.jpg" width="600" height = "300">
+</p>
+
+## Motor base Sub-assembly
+
+Place the motors into the provided mounts and secure them with the motor caps using the M3 x 4mm screws. Using the M3 x 70 mm screw mount the long stand-offs. Place the Feather Sense assembly in the front holder.
+
+<p align="center">
+<img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/motor_driver_sensor.jpg" width="600" height = "300">
+</p>
+
+Connect the motors to the Motor Driver and the Feather Sense using the following picture and diagram:
+
+<p align="center">
+<img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/wires.jpg" width="600" height = "300">
+</p>
+
+### Right Motor
+
+| Motor Pin | Feather Sense Pin | Motor Driver Pin |
+|-----------|-------------------|------------------|
+| M1        |                   | OUT4             |
+| GND       | A0                |                  |
+| C1        | A1                |                  |
+| C2        | A2                |                  |
+| VCC       | A3                |                  |
+| M2        |                   | OUT3             |
+
+### Left Motor
+
+| Motor Pin | Feather Sense Pin | Motor Driver Pin |
+|-----------|-------------------|------------------|
+| M1        |                   | OUT2             |
+| GND       | A0                |                  |
+| C1        | D5                |                  |
+| C2        | D6                |                  |
+| VCC       | A4                |                  |
+| M2        |                   | OUT1             |
+
+
+## Powerboost Sub-assembly
+Screw the Powerboost into one for the two Powerboost and SBC Mounts using the M3 x 4mm screws. After mounting the Powerboost solder the breakout board to the pins on the Powerboost using the following orientation:
+
+<p align="center">
+<img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/powerboost_breakout.jpg" width="600" height = "300">
+</p>
+
+Solder wires to the back bad to enable the coupled charging tabs.
+
+## Raspberry Sub-assembly
+
+Mount the Raspberry Pi to the remaining Powerboost and SBC Mount using the M3 x 4mm screws.
+
+<p align="center">
+<img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/raspberry_pi_mount.jpg" width="600" height = "300">
+</p>
+
+## Full Assembly
