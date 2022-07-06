@@ -19,6 +19,8 @@ Connect the motors to the Motor Driver and the Feather Sense using the following
 <img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/wires.jpg" width="600" height = "300">
 </p>
 
+Connect the 3V0 pin on the Feather Sense to the EEP pin on the motor driver. This will enable the motor driver.
+
 ### Right Motor
 
 | Motor Pin | Feather Sense Pin | Motor Driver Pin |
