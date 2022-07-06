@@ -25,3 +25,7 @@ static domain_name_servers=*ROUTER IP*
 
 ## Setting ROS Master and ROS IP
 Open the bashrc file and scroll to the bottom, there you will need to change the `ROS_IP` to be the IP of the robot. The `ROS_MASTER_URL` need to be changed to the IP address of the computer that will run roscore.
+
+## Camera Server Integration
+
+To use the Swarm robot with the camera server an AprilTag will need to be placed on top. Ensure the tag is pointing in the forward direction of the robot. The tag id and the robot hostname will need to be added to the `robots.json` file located at `ROS1/ros_ws/src/camera_server/src/robots.json` use the tag id as the key and the hostname as the value. Push the file to the forked repo so that the file is synced on the robots.
