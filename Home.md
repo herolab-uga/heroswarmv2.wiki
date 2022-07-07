@@ -34,12 +34,12 @@ Steps for assembling the robot
 ## Required parts
 Take a moment to identify the parts required for assembly (see figure 1)
 <p align="center">
-<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/raspberry_pi.avif width="650" height ="300">
-<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/power_boost.jpg width="650" height ="300">
-<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/motors.jpg width="650" height ="300">
-<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/motor_driver.jpg width="650" height ="300">
-<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/drv8833.jpeg width="650" height ="300">
-<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/feather_sense.jpg width="650" height ="300">
+<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/raspberry_pi.avif width="350" height ="300">
+<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/power_boost.jpg width="350" height ="300">
+<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/motors.jpg width="350" height ="300">
+<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/motor_driver.jpg width="350" height ="300">
+<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/drv8833.jpeg width="350" height ="300">
+<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/feather_sense.jpg width="350" height ="300">
 <img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/full%20assembly.jpg width="650" height ="300">
 <img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/full%20assembly.jpg width="650" height ="300">
 <img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/full%20assembly.jpg width="650" height ="300">
