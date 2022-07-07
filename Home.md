@@ -16,9 +16,7 @@ used tags in the [robots.json](ROS1/ros_ws/src/camera_server/src/robots.json).
 A fully assembled bot looks something like this
 
 <p align="center">
-    <img src= width="350" height ="300">
-
-    <img src= width="350" height ="300">
+    <img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/full%20assembly.jpg width="350" height ="300">
 </p>
 
 **Note:** You can right-click and open the image in a new page for clarity.
