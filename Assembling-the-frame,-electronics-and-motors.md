@@ -7,7 +7,7 @@ Using some hot glue, glue the motor driver to the back of the Feather Sense fram
 
 ## Motor base Sub-assembly
 
-Place the motors into the provided mounts and secure them with the motor caps using the M3 x 4mm screws. Using the M3 x 70 mm screw mount the long stand-offs. Place the Feather Sense assembly in the front holder.
+Place the motors into the provided mounts and secure them with the motor caps using the M3 x 4mm screws. Using the M3 x 70 mm screw mount the long stand-offs use a nut to secure the standoffs. Place the Feather Sense assembly in the front holder.
 
 <p align="center">
 <img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/motor_driver_sensor.jpg" width="600" height = "300">
@@ -62,3 +62,11 @@ Mount the Raspberry Pi to the remaining Powerboost and SBC Mount using the M3 x 
 </p>
 
 ## Full Assembly
+Place the Powerboost subassembly on long standoffs. Connect the VCC and GND wires on the motor driver to the breakout pins of the Powerboost board. Connect the Feather Sense Bat pin to the Bat pin on the Powerboost breakout board. Place the short standoffs on top of the Powerboost assembly. Place the Raspberry Pi assembly on top of the short standoffs. Secure the Raspberry Pi assembly to the standoffs use the M3 x 5mm bolts. Connect the I2C lines from the Feather Sense to the Raspberry, use the pinout below to find the pins. Connect the 5V0 and the GND pins of the Raspberry Pi to the breakout pins on the Powerboost.
+
+## Full assembled robot
+
+<p align="center">
+<img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/full%20assembly.jpg" width="600" height = "300">
+
+</p>
