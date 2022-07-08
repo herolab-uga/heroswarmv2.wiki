@@ -43,7 +43,7 @@ Take a moment to identify the parts required for assembly (see figure 1)
 <img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/motor_base_model.png width="350" height ="300">
 <img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/dual_mount.png width="350" height ="300">
 <img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/long.png width="100" height ="300">
-<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/small.png width="100" height ="100">
+<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/small.png width="100" height ="200">
 </p>
 
 
