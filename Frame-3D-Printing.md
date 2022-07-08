@@ -13,11 +13,6 @@ The HEROSwarm V2 frame is designed for 3D printing. The .stl files are available
  
 You should download the files and import them into a slicer depending on the printer you want to use. For single robots, the Creality printer in the lab will suffice, you will need can get the installer for the Creality Slicer [here](https://www.creality.com/pages/download-ender-3-v2?spm=..page_1934481.products_display_1.1). If multiple Swarmbots are being made contact the Fabrication Lab at Driftmier to use their printers.
 
-<p align="center">
-<img src="" width="300" height = "300">
-<img src="" width="300" height = "300">
-</p>
-
 
 ## Steps for 3D printing
 ** Slicing the Parts
@@ -27,6 +22,5 @@ Import the parts to the Creality Slicer and arrange them so that they fit on the
 If you are using the lab printer, the first step is to get the 3D printer ready. Check the filament spool to make sure there is enough to complete the print based on the estimate from the slicer, and apply glue to the bed to promote part adhesion. Insert the SD card with the slicer files, navigate the file system to find the Swarm Body files, and start printing. The printer will heat up and start printing. Watch the first layer to make sure the parts are printing correctly. When all the parts are printed remove the bed and wash it so that the glue build-up does affect future prints.   
 
 <p align="center">
-<img src= width="300" height = "300">
-<img src= width="300" height = "300">
+<img src=https://github.com/herolab-uga/heroswarmv2/blob/main/images/creality_slicer.png width="300" height = "300">
 </p>
