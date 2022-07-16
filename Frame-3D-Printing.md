@@ -4,11 +4,12 @@ The HEROSwarm V2 frame is designed for 3D printing. The .stl files are available
 
 |Part                           |Quantity|
 |-------------------------------|--------|
-|Motor Mount                    |   1    |
-|Powerboost and SBC Mount       |   2    |
-|Feather Sense Mount            |   1    |
-|Short Pillars                  |   4    |
-|Long Pillars                   |   4    |
+|[Motor Mount](https://github.com/herolab-uga/heroswarmv2/blob/main/models/HeroSwarm%20V2.2%20drv8835_Motors%20%2B%20H-Bridge%20v5.stl)                    |   1    |
+|[Powerboost and SBC Mount](https://github.com/herolab-uga/heroswarmv2/blob/main/models/HeroSwarm%20V2.2%20drv8835_PiMount%20v4%20v8.stl)       |   2    |
+|[Feather Sense Mount](https://github.com/herolab-uga/heroswarmv2/blob/main/models/Feather%20Mount%20Copy%20v1.stl)            |   1    |
+|[Short Pillars](https://github.com/herolab-uga/heroswarmv2/blob/main/models/Short_Support%20v3.stl)                  |   4    |
+|[Long Pillars](https://github.com/herolab-uga/heroswarmv2/blob/main/models/Long_Support%20v4.stl)                   |   4    |
+|[Motor Cap](https://github.com/herolab-uga/heroswarmv2/blob/main/models/Motor%20Cap%20Updated%20v4.stl)| 2|
 
  
 You should download the files and import them into a slicer depending on the printer you want to use. For single robots, the Creality printer in the lab will suffice, you will need can get the installer for the Creality Slicer [here](https://www.creality.com/pages/download-ender-3-v2?spm=..page_1934481.products_display_1.1). If multiple Swarmbots are being made contact the Fabrication Lab at Driftmier to use their printers.
