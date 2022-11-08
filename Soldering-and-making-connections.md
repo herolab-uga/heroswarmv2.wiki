@@ -10,3 +10,11 @@ The motor driver and the Feather Sense need pins soldered to them. Place the hea
 <img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/feather_sense.jpg" width="300" height = "300">
 <img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/motor_driver.jpg" width="300" height = "300">
 </p>
+
+### 2. Electrical connections
+
+Use the below electrical diagram to complete the connections and soldering.
+
+<p align="center">
+<img src="https://github.com/herolab-uga/heroswarmv2/blob/main/images/condensed_schematic.png" width="300" height = "300">
+</p>
